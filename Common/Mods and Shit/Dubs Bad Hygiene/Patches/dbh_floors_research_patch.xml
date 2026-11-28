@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- Dubs Bad Hygiene: stone mosaic tiles need Carpentry and Stonecutting, the steel mosaic tile Carpentry and Smithing -->
   <Operation Class="PatchOperationSequence">
     <operations>
       <li Class="PatchOperationReplace">

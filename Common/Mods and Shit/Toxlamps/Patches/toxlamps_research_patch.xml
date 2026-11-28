@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Toxifier lamps need Toxifier generator plus the electric research their lamp type needs -->
   <Operation Class="PatchOperationSequence">
     <operations>
       <li Class="PatchOperationRemove">

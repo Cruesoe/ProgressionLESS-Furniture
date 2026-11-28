@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Node Research: mark the first furniture projects as research foundations -->
   <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Tables" or defName="Ferny_Column"]</xpath>
     <value>
@@ -9,7 +8,6 @@
     </value>
   </Operation>
 
-  <!-- Node Research: icon for Carpentry -->
   <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Column"]</xpath>
     <value>

@@ -2,7 +2,6 @@
 <Patch>
   <Operation Class="PatchOperationSequence">
     <operations>
-      <!-- Restraints: restraint chair, rack, pole, cross, pillory, guillotine and X-frame -->
       <li Class="PatchOperationRemove">
         <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintRackResearch" or defName="CE_RestraintPoleResearch" or defName="CE_RestraintCrossResearch" or defName="CE_PilloryResearch" or defName="CE_GuillotineResearch" or defName="CE_XFrameRestraintResearch" or defName="CE_WallMountedCotResearch"]</xpath>
       </li>
@@ -40,7 +39,6 @@
           </researchPrerequisites>
         </value>
       </li>
-      <!-- Prisoner housing: cages and wall-mounted cot -->
       <li Class="PatchOperationReplace">
         <xpath>/Defs/ResearchProjectDef[defName="CE_PrisonerCages"]/label</xpath>
         <value>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Hex tile and spikecore plates take the steel tile's research -->
   <Operation Class="PatchOperationRemove">
     <success>Always</success>
     <xpath>/Defs/TerrainDef[defName="Tile_Transhumanist" or defName="Plates_Spikecore"]/researchPrerequisites</xpath>
@@ -15,7 +14,6 @@
       </researchPrerequisites>
     </value>
   </Operation>
-  <!-- Totemic boards and slabs take the wood floor's research -->
   <Operation Class="PatchOperationRemove">
     <success>Always</success>
     <xpath>/Defs/TerrainDef[defName="Boards_Totemic"]/researchPrerequisites</xpath>

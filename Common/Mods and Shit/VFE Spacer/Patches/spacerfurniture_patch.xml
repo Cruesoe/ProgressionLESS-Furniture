@@ -61,7 +61,6 @@
 
 
 
-<!-- Ergonomic bed research prerequisite for advanced bedrooms -->
 	<Operation Class="PatchOperationConditional">
 		<xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
 		<match Class="PatchOperationAdd">

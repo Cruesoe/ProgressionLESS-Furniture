@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Carpentry takes the curtain door's cost -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ResearchProjectDef[defName="Ferny_Column"]/baseCost</xpath>
     <value>

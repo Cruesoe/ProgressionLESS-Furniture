@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- The plain embrasure builds with Carpentry; the rustic embrasure stays with the other ReBuild walls -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="CE_Embrasure"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
@@ -20,7 +19,6 @@
       </value>
     </nomatch>
   </Operation>
-  <!-- Fine embrasure (VFE Architect + Royalty) takes the pretty wall's research -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="HRK_FineEmbrasure"]</xpath>
     <match Class="PatchOperationSequence">
@@ -40,7 +38,7 @@
       </operations>
     </match>
   </Operation>
-  <!-- Rustic embrasure (ReBuild) takes the rustic wall's research: VFE Tribals' Construction, or none without VFE Tribals -->
+  <!-- Without VFE Tribals the rustic embrasure needs no research -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
     <match Class="PatchOperationConditional">

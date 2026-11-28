@@ -373,8 +373,6 @@
                 </Operation>
 
 
-<!-- Beds: Basic furniture research prerequisite -->
-
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="Bedroll"]/researchPrerequisites</xpath>
                   <match Class="PatchOperationReplace">
@@ -419,8 +417,6 @@
                   </match>
                 </Operation>
 
-
-<!-- Chairs: Basic furniture research prerequisite -->
 
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="DiningChair"]/researchPrerequisites</xpath>
@@ -580,8 +576,6 @@
 </Operation>
 
 
-
-<!-- Force cloth bed buildings to use only Cloth beds research -->
 
 <Operation Class="PatchOperationRemove">
   <success>Always</success>
