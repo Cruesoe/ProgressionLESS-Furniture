@@ -25,6 +25,9 @@
     <techLevel>Medieval</techLevel>
     <researchViewX>2.00</researchViewX>
     <researchViewY>8.20</researchViewY>
+    <prerequisites>
+      <li>ComplexFurniture</li>
+    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>

@@ -30,6 +30,24 @@
                     </value>
                 </Operation>
 
+                <Operation Class="PatchOperationConditional">
+                  <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+                  <match Class="PatchOperationAdd">
+                    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+                    <value>
+                      <li>Ferny_WindowWall</li>
+                    </value>
+                  </match>
+                  <nomatch Class="PatchOperationAdd">
+                    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+                    <value>
+                      <prerequisites>
+                        <li>Ferny_WindowWall</li>
+                      </prerequisites>
+                    </value>
+                  </nomatch>
+                </Operation>
+
 <!-- Research -->
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="PlantPot"]/researchPrerequisites</xpath>

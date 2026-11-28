@@ -11,6 +11,7 @@
           <prerequisites>
             <li>DankPyon_TextileSpinning</li>
             <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+            <li>Ferny_WindowWall</li>
           </prerequisites>
         </value>
       </match>
@@ -20,6 +21,7 @@
           <prerequisites>
             <li>DankPyon_TextileSpinning</li>
             <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+            <li>Ferny_WindowWall</li>
           </prerequisites>
         </value>
       </nomatch>
@@ -158,6 +160,7 @@
       <value>
         <prerequisites>
           <li>Ferny_Tables</li>
+          <li>ComplexFurniture</li>
         </prerequisites>
       </value>
     </match>
@@ -166,6 +169,7 @@
       <value>
         <prerequisites>
           <li>Ferny_Tables</li>
+          <li>ComplexFurniture</li>
         </prerequisites>
       </value>
     </nomatch>
