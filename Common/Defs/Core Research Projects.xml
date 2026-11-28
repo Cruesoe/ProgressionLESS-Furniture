@@ -51,7 +51,7 @@
     <defName>Ferny_Tables</defName>
     <label>Basic furniture</label>
     <description>Build tables, chairs, stools, benches and sitting cushions, bedrolls and simple beds, and sleeping boxes and beds for animals.</description>
-    <baseCost>500</baseCost>
+    <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <researchViewX>1.00</researchViewX>
     <researchViewY>7.50</researchViewY>
