@@ -8,7 +8,7 @@
 		<xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]</xpath>
 		<value>
 			<prerequisites Inherit="False">
-				<li>Ferny_Tables</li>
+				<li>ComplexFurniture</li>
 			</prerequisites>
 		</value>
 	</Operation>

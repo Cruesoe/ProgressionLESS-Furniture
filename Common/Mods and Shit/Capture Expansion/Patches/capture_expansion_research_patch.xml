@@ -27,7 +27,7 @@
         <xpath>/Defs/ResearchProjectDef[defName="CE_RestraintChairResearch"]/prerequisites</xpath>
         <value>
           <prerequisites>
-            <li>Ferny_Tables</li>
+            <li>ComplexFurniture</li>
           </prerequisites>
         </value>
       </li>
@@ -58,6 +58,14 @@
             <li>CE_PrisonerCages</li>
             <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
           </researchPrerequisites>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>/Defs/ResearchProjectDef[defName="CE_PrisonerCages"]/prerequisites</xpath>
+        <value>
+          <prerequisites>
+            <li>CE_RestraintChairResearch</li>
+          </prerequisites>
         </value>
       </li>
     </operations>
