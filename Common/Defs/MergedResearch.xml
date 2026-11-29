@@ -42,7 +42,7 @@
       <li>ClassicStart</li>
     </tags>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      <li>Ferny_WindowWall</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="VanillaExpanded.VFECore,Ludeon.RimWorld.Ideology">
