@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Hex tile and spikecore plates take the steel tile's research -->
   <Operation Class="PatchOperationRemove">
     <success>Always</success>
     <xpath>/Defs/TerrainDef[defName="Tile_Transhumanist" or defName="Plates_Spikecore"]/researchPrerequisites</xpath>
@@ -10,12 +9,11 @@
     <xpath>/Defs/TerrainDef[defName="Tile_Transhumanist" or defName="Plates_Spikecore"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
-        <li>Ferny_Floors</li>
+        <li>Ferny_Column</li>
         <li>Smithing</li>
       </researchPrerequisites>
     </value>
   </Operation>
-  <!-- Totemic boards and slabs take the wood floor's research -->
   <Operation Class="PatchOperationRemove">
     <success>Always</success>
     <xpath>/Defs/TerrainDef[defName="Boards_Totemic"]/researchPrerequisites</xpath>
@@ -25,7 +23,7 @@
     <xpath>/Defs/TerrainDef[defName="Boards_Totemic"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
-        <li>Ferny_Floors</li>
+        <li>Ferny_Column</li>
       </researchPrerequisites>
     </value>
   </Operation>
@@ -38,7 +36,7 @@
     <xpath>/Defs/ThingDef[defName="TotemicSlab_Medium" or defName="TotemicSlab_Broad"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
-        <li>Ferny_Floors</li>
+        <li>Ferny_Column</li>
       </researchPrerequisites>
     </value>
   </Operation>

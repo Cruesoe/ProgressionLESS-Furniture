@@ -34,7 +34,7 @@
     <defName>Ferny_Crib</defName>
     <label>Nursery</label>
     <description>Build cribs, toys, mobiles and buntings for children.</description>
-    <baseCost>400</baseCost>
+    <baseCost>300</baseCost>
     <techLevel>Medieval</techLevel>
     <researchViewX>6.00</researchViewX>
     <researchViewY>8.20</researchViewY>
@@ -42,7 +42,7 @@
       <li>ClassicStart</li>
     </tags>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      <li>Ferny_WindowWall</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="VanillaExpanded.VFECore,Ludeon.RimWorld.Ideology">

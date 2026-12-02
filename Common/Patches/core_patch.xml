@@ -30,6 +30,24 @@
                     </value>
                 </Operation>
 
+                <Operation Class="PatchOperationConditional">
+                  <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+                  <match Class="PatchOperationAdd">
+                    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+                    <value>
+                      <li>Ferny_WindowWall</li>
+                    </value>
+                  </match>
+                  <nomatch Class="PatchOperationAdd">
+                    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+                    <value>
+                      <prerequisites>
+                        <li>Ferny_WindowWall</li>
+                      </prerequisites>
+                    </value>
+                  </nomatch>
+                </Operation>
+
 <!-- Research -->
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="PlantPot"]/researchPrerequisites</xpath>
@@ -195,7 +213,7 @@
                     <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]/researchPrerequisites</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                    </value>
                   </match>
@@ -203,7 +221,7 @@
                     <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                     </value>
                   </nomatch>
@@ -215,7 +233,7 @@
                     <xpath>/Defs/ThingDef[defName="AnimalBed"]/researchPrerequisites</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                    </value>
                   </match>
@@ -223,7 +241,7 @@
                     <xpath>/Defs/ThingDef[defName="AnimalBed"]</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                     </value>
                   </nomatch>
@@ -355,15 +373,13 @@
                 </Operation>
 
 
-<!-- Ferny_Bedroll research prerequisite -->
-
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="Bedroll"]/researchPrerequisites</xpath>
                   <match Class="PatchOperationReplace">
                     <xpath>/Defs/ThingDef[defName="Bedroll"]/researchPrerequisites</xpath>
                     <value>
                       <researchPrerequisites Inherit="False">
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                    </value>
                   </match>
@@ -371,7 +387,7 @@
                     <xpath>/Defs/ThingDef[defName="Bedroll"]</xpath>
                     <value>
                       <researchPrerequisites Inherit="False">
-                        <li>Ferny_Bedroll</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                     </value>
                   </nomatch>
@@ -386,7 +402,7 @@
                       <xpath>/Defs/ThingDef[defName="BedrollDouble"]/researchPrerequisites</xpath>
                       <value>
                         <researchPrerequisites Inherit="False">
-                          <li>Ferny_Bedroll</li>
+                          <li>Ferny_Tables</li>
                         </researchPrerequisites> 
                       </value>
                     </match>
@@ -394,7 +410,7 @@
                       <xpath>/Defs/ThingDef[defName="BedrollDouble"]</xpath>
                       <value>
                         <researchPrerequisites Inherit="False">
-                          <li>Ferny_Bedroll</li>
+                          <li>Ferny_Tables</li>
                         </researchPrerequisites> 
                       </value>
                     </nomatch>
@@ -402,15 +418,13 @@
                 </Operation>
 
 
-<!-- Ferny_Chair research prerequisite -->
-
                 <Operation Class="PatchOperationConditional">
                   <xpath>/Defs/ThingDef[defName="DiningChair"]/researchPrerequisites</xpath>
                   <match Class="PatchOperationReplace">
                     <xpath>/Defs/ThingDef[defName="DiningChair"]/researchPrerequisites</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Chair</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                    </value>
                   </match>
@@ -418,7 +432,7 @@
                     <xpath>/Defs/ThingDef[defName="DiningChair"]</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Chair</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                     </value>
                   </nomatch>
@@ -431,7 +445,7 @@
                     <xpath>/Defs/ThingDef[defName="Stool"]/researchPrerequisites</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Chair</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                    </value>
                   </match>
@@ -439,7 +453,7 @@
                     <xpath>/Defs/ThingDef[defName="Stool"]</xpath>
                     <value>
                       <researchPrerequisites>
-                        <li>Ferny_Chair</li>
+                        <li>Ferny_Tables</li>
                       </researchPrerequisites> 
                     </value>
                   </nomatch>
@@ -562,8 +576,6 @@
 </Operation>
 
 
-
-<!-- Force cloth bed buildings to use only Cloth beds research -->
 
 <Operation Class="PatchOperationRemove">
   <success>Always</success>

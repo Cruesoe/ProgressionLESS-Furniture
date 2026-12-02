@@ -3,7 +3,6 @@
 <Patch>
 
 
-    <!-- Rename ReBuild glass walls into window walls -->
     <Operation Class="PatchOperationReplace">
         <xpath>/Defs/ThingDef[defName="RB_GlassWall"]/label</xpath>
         <value>
@@ -18,7 +17,6 @@
         </value>
     </Operation>
 
-    <!-- Window wall family research -->
     <Operation Class="PatchOperationReplace">
         <xpath>/Defs/ThingDef[defName="RB_GlassWall"]/researchPrerequisites</xpath>
         <value>
