@@ -21,7 +21,7 @@ namespace ProgressionLESSFurniture
             SetPrerequisites("VFE_LongPlantPot", "Ferny_PlantPots");
             SetPrerequisites("Table_Counter", "ComplexFurniture", "Ferny_Tables");
             SetPrerequisites("Crib", "Ferny_Crib", "Ferny_RoughCrib");
-            AddToDropdown("Ferny_Floors", "ksFloor_WoodPlank", "ksFloor_WoodParquet");
+            AddToDropdown("Ferny_Column", "ksFloor_WoodPlank", "ksFloor_WoodParquet");
         }
 
         // Adds the project to every terrain in the given designator dropdowns (Flooring Floors' material variants), after all patches have run
