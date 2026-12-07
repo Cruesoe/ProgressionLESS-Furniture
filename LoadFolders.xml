@@ -24,6 +24,7 @@
     <li IfModActiveAll="xmb.ancienturbanruins.mo,Mumei.Signs">Common/Mods and Shit/Ancient Urban Ruins + Signs and Comments</li>
     <li IfModActive="eeg.architecture">Common/Mods and Shit/Architecture of the Rim</li>
     <li IfModActive="zylle.clocks">Common/Mods and Shit/Clocks</li>
+    <li IfModActive="asunib.TheseAreOurPeople">Common/Mods and Shit/These Are Our People</li>
     <li IfModActive="Van.DACrypts">Common/Mods and Shit/Dark Ages CAT</li>
     <li IfModActive="DSP.HalituisAmaricanous">Common/Mods and Shit/Dune Style</li>
     <li IfModActive="alt4s.Deck2">Common/Mods and Shit/Deck 2</li>
@@ -140,6 +141,7 @@
     <li IfModActiveAll="xmb.ancienturbanruins.mo,Mumei.Signs">Common/Mods and Shit/Ancient Urban Ruins + Signs and Comments</li>
     <li IfModActive="eeg.architecture">Common/Mods and Shit/Architecture of the Rim</li>
     <li IfModActive="zylle.clocks">Common/Mods and Shit/Clocks</li>
+    <li IfModActive="asunib.TheseAreOurPeople">Common/Mods and Shit/These Are Our People</li>
     <li IfModActive="Van.DACrypts">Common/Mods and Shit/Dark Ages CAT</li>
     <li IfModActive="DSP.HalituisAmaricanous">Common/Mods and Shit/Dune Style</li>
     <li IfModActive="alt4s.Deck2">Common/Mods and Shit/Deck 2</li>
