@@ -20,7 +20,7 @@
   <ResearchProjectDef>
     <defName>Ferny_ClothBeds</defName>
     <label>Cloth beds</label>
-    <description>Build comfortable cloth beds, including comfy beds.</description>
+    <description>Build comfortable cloth and fur beds, including comfy beds.</description>
     <baseCost>550</baseCost>
     <techLevel>Medieval</techLevel>
     <researchViewX>2.00</researchViewX>
@@ -124,7 +124,7 @@
   <ResearchProjectDef>
     <defName>Ferny_PokerTable</defName>
     <label>Gaming tables</label>
-    <description>Build poker, billiards and roulette tables.</description>
+    <description>Build poker, billiards, roulette and automatic mahjong tables.</description>
     <baseCost>700</baseCost>
     <techLevel>Industrial</techLevel>
     <researchViewX>3.00</researchViewX>

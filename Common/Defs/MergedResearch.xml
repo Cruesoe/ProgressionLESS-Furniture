@@ -70,7 +70,7 @@
   <ResearchProjectDef>
     <defName>Ferny_WindowWall</defName>
     <label>Architecture</label>
-    <description>Build ornate doors, window walls, prison walls, door frames and eaves.</description>
+    <description>Build ornate doors, window walls, prison walls and doors, castle walls, door frames, eaves and metal floors.</description>
     <baseCost>500</baseCost>
     <techLevel>Medieval</techLevel>
     <researchViewX>7.00</researchViewX>
