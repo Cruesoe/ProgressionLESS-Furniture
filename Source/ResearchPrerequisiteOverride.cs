@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Reflection;
 using RimWorld;
 using Verse;
 
@@ -22,6 +23,76 @@ namespace ProgressionLESSFurniture
             SetPrerequisites("Table_Counter", "ComplexFurniture", "Ferny_Tables");
             SetPrerequisites("Crib", "Ferny_Crib", "Ferny_RoughCrib");
             AddToDropdown("Ferny_Column", "ksFloor_WoodPlank", "ksFloor_WoodParquet");
+            AddToFloors("Smithing", "Ferny_WindowWall", keepOld: true);
+            AddToFloors("VFET_Construction", "Ferny_Column", keepOld: false);
+            SetRoyalBeds();
+            ClearUnlockCaches();
+        }
+
+        // Every floor that needs the old project also needs the new one, or needs it instead when keepOld is false
+        private static void AddToFloors(string oldProject, string newProject, bool keepOld)
+        {
+            ResearchProjectDef oldDef = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(oldProject);
+            ResearchProjectDef newDef = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(newProject);
+            if (oldDef == null || newDef == null)
+            {
+                return;
+            }
+
+            foreach (TerrainDef terrain in DefDatabase<TerrainDef>.AllDefsListForReading)
+            {
+                if (!terrain.IsFloor || terrain.researchPrerequisites == null || !terrain.researchPrerequisites.Contains(oldDef))
+                {
+                    continue;
+                }
+
+                // A copy, as generated material variants can share one list
+                var prerequisites = new List<ResearchProjectDef>(terrain.researchPrerequisites);
+                if (!keepOld)
+                {
+                    prerequisites.RemoveAll(project => project == oldDef);
+                }
+
+                if (!prerequisites.Contains(newDef))
+                {
+                    prerequisites.Add(newDef);
+                }
+
+                terrain.researchPrerequisites = prerequisites;
+            }
+        }
+
+        // Royal furniture is the only research for royal beds, generated guest variants included (VE Furniture)
+        private static void SetRoyalBeds()
+        {
+            ResearchProjectDef royal = DefDatabase<ResearchProjectDef>.GetNamedSilentFail("MF_RoyalFurniture");
+            if (royal == null)
+            {
+                return;
+            }
+
+            SetPrerequisites("RoyalBed", "MF_RoyalFurniture");
+            SetPrerequisites("Bed_Kingsize", "MF_RoyalFurniture");
+            SetPrerequisites("DankPyon_RoyalTudorBed", "MF_RoyalFurniture");
+            foreach (ThingDef thing in DefDatabase<ThingDef>.AllDefsListForReading)
+            {
+                if (thing.IsBed && thing.researchPrerequisites != null && thing.researchPrerequisites.Contains(royal))
+                {
+                    thing.researchPrerequisites = new List<ResearchProjectDef> { royal };
+                }
+            }
+        }
+
+        // Unlock lists read before the changes above would still show the old research
+        private static void ClearUnlockCaches()
+        {
+            FieldInfo unlockedDefs = typeof(ResearchProjectDef).GetField("cachedUnlockedDefs", BindingFlags.Instance | BindingFlags.NonPublic);
+            FieldInfo hyperlinks = typeof(ResearchProjectDef).GetField("cachedHyperlinks", BindingFlags.Instance | BindingFlags.NonPublic);
+            foreach (ResearchProjectDef project in DefDatabase<ResearchProjectDef>.AllDefsListForReading)
+            {
+                unlockedDefs?.SetValue(project, null);
+                hyperlinks?.SetValue(project, null);
+            }
         }
 
         // Adds the project to every terrain in the given designator dropdowns (Flooring Floors' material variants), after all patches have run
