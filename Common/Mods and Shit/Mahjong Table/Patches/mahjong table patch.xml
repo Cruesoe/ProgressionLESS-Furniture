@@ -47,7 +47,9 @@
     <xpath>/Defs/ThingDef[defName="YF_MahjongTable_AA"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites Inherit="False">
+        <li>Ferny_PokerTable</li>
         <li>Ferny_ChessTable</li>
+        <li>Electricity</li>
       </researchPrerequisites>
     </value>
   </match>
@@ -55,7 +57,9 @@
     <xpath>/Defs/ThingDef[defName="YF_MahjongTable_AA"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
+        <li>Ferny_PokerTable</li>
         <li>Ferny_ChessTable</li>
+        <li>Electricity</li>
       </researchPrerequisites>
     </value>
   </nomatch>
@@ -67,7 +71,9 @@
     <xpath>/Defs/ThingDef[defName="YF_MahjongTable_BA"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites Inherit="False">
+        <li>Ferny_PokerTable</li>
         <li>Ferny_ChessTable</li>
+        <li>Electricity</li>
       </researchPrerequisites>
     </value>
   </match>
@@ -75,7 +81,9 @@
     <xpath>/Defs/ThingDef[defName="YF_MahjongTable_BA"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
+        <li>Ferny_PokerTable</li>
         <li>Ferny_ChessTable</li>
+        <li>Electricity</li>
       </researchPrerequisites>
     </value>
   </nomatch>

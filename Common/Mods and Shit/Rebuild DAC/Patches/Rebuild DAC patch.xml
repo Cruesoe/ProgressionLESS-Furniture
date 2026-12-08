@@ -1,44 +1,34 @@
-<?xml version="1.0" encoding="utf-8" ?>
-<Patch>              
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Vanilla Furniture Expanded - Architect</li>
     </mods>
-    <match Class="PatchOperationSequence">
-    <operations>
-
-
-    <li Class="PatchOperationAddModExtension">
-        <success>Always</success>
-        <xpath>/Defs/ThingDef[defName="RB_CellWall"]</xpath>
-        <value>
-      <li Class="VFEArchitect.BuildingExtension_PrisonerProof"></li>
-        </value>
-    </li>
-
-
-
-
-                <li Class="PatchOperationReplace">
-                    <xpath>Defs/ThingDef[defName="RB_CellWall"]/researchPrerequisites</xpath>
-                    <value>
-                        <researchPrerequisites>
-                        	<li>Ferny_WindowWall</li>
-                        	<li>Smithing</li>
-                        </researchPrerequisites>
-                    </value>
-                </li>
-
-    </operations>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/ThingDef[defName="RB_CellWall"]</xpath>
+      <value>
+        <li Class="VFEArchitect.BuildingExtension_PrisonerProof" />
+      </value>
     </match>
   </Operation>
 
-
-
-
-
-
-
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName="RB_CellWall" or defName="RB_CellDoor"]/researchPrerequisites</xpath>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="RB_CellWall" or defName="RB_CellDoor"]</xpath>
+        <value>
+          <researchPrerequisites Inherit="False">
+            <li>Ferny_WindowWall</li>
+            <li>Smithing</li>
+          </researchPrerequisites>
+        </value>
+      </li>
+    </operations>
+  </Operation>
 
   <!-- Without Medieval Overhaul, ReBuild's rustic wall replaces VFE Architect's log wall -->
   <Operation Class="PatchOperationFindMod">

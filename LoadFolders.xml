@@ -78,6 +78,7 @@
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods and Shit/VFE Spacer</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaquestsexpanded.ancients">Common/Mods and Shit/VQE Ancients</li>
     <li IfModActiveAll="erin.decorations,VanillaExpanded.VFEArt">Common/Mods and Shit/Erin Decorations + VFE Art</li>
     <li IfModActiveAll="ponpeco.pfkidsroom,VanillaExpanded.VFEArt">Common/Mods and Shit/Ponpeco Kids Room + VFE Art</li>
@@ -104,6 +105,8 @@
     <li IfModActiveAll="biomesteam.biomesfossils,dark.signs">Common/Mods and Shit/Biomes Fossils + Signs and Comments</li>
     <li IfModActiveAll="biomesteam.biomesfossils,Mumei.Signs">Common/Mods and Shit/Biomes Fossils + Signs and Comments</li>
     <li IfModActive="RedMattis.BSFurniture">Common/Mods and Shit/Big and Small Furniture</li>
+    <li IfModActiveAll="RedMattis.BSFurniture,DankPyon.Medieval.Overhaul">Common/Mods and Shit/Big and Small Furniture + Medieval Overhaul</li>
+    <li IfModActiveAll="RedMattis.BSFurniture,DankPyon.Medieval.Overhaul,VanillaExpanded.VFECore">Common/Mods and Shit/Big and Small Furniture + Medieval Overhaul + VE Furniture</li>
     <li IfModActiveAll="RedMattis.BSFurniture,Ludeon.RimWorld.Biotech">Common/Mods and Shit/Big and Small Furniture + Biotech</li>
     <li IfModActiveAll="RedMattis.BSFurniture,VanillaExpanded.VFECore">Common/Mods and Shit/Big and Small Furniture + VE Furniture</li>
     <li IfModActiveAll="RedMattis.BSFurniture,Animal.BedsNew">Common/Mods and Shit/Big and Small Furniture + More Animal Beds</li>
@@ -195,6 +198,7 @@
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods and Shit/VFE Spacer</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaquestsexpanded.ancients">Common/Mods and Shit/VQE Ancients</li>
     <li IfModActiveAll="erin.decorations,VanillaExpanded.VFEArt">Common/Mods and Shit/Erin Decorations + VFE Art</li>
     <li IfModActiveAll="ponpeco.pfkidsroom,VanillaExpanded.VFEArt">Common/Mods and Shit/Ponpeco Kids Room + VFE Art</li>
@@ -221,6 +225,8 @@
     <li IfModActiveAll="biomesteam.biomesfossils,dark.signs">Common/Mods and Shit/Biomes Fossils + Signs and Comments</li>
     <li IfModActiveAll="biomesteam.biomesfossils,Mumei.Signs">Common/Mods and Shit/Biomes Fossils + Signs and Comments</li>
     <li IfModActive="RedMattis.BSFurniture">Common/Mods and Shit/Big and Small Furniture</li>
+    <li IfModActiveAll="RedMattis.BSFurniture,DankPyon.Medieval.Overhaul">Common/Mods and Shit/Big and Small Furniture + Medieval Overhaul</li>
+    <li IfModActiveAll="RedMattis.BSFurniture,DankPyon.Medieval.Overhaul,VanillaExpanded.VFECore">Common/Mods and Shit/Big and Small Furniture + Medieval Overhaul + VE Furniture</li>
     <li IfModActiveAll="RedMattis.BSFurniture,Ludeon.RimWorld.Biotech">Common/Mods and Shit/Big and Small Furniture + Biotech</li>
     <li IfModActiveAll="RedMattis.BSFurniture,VanillaExpanded.VFECore">Common/Mods and Shit/Big and Small Furniture + VE Furniture</li>
     <li IfModActiveAll="RedMattis.BSFurniture,Animal.BedsNew">Common/Mods and Shit/Big and Small Furniture + More Animal Beds</li>
