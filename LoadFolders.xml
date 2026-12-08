@@ -84,8 +84,8 @@
     <li IfModActive="yayoflake.mahjong">Common/Mods and Shit/Mahjong Table</li>
     <li IfModActiveAll="mo.decorationsluxury,dark.signs">Common/Mods and Shit/Banquet Decorations + Signs and Comments</li>
     <li IfModActiveAll="mo.decorationsluxury,Mumei.Signs">Common/Mods and Shit/Banquet Decorations + Signs and Comments</li>
-    <li IfModActive="scpchemfuel.appliances">Common/Mods and Shit/Appliances Expanded</li>
-    <li IfModActiveAll="scpchemfuel.appliances,Ludeon.RimWorld.Ideology">Common/Mods and Shit/Appliances Expanded + Ideology</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances">Common/Mods and Shit/Appliances Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="Ludeon.RimWorld.Ideology">Common/Mods and Shit/Appliances Expanded + Ideology</li>
     <li IfModActive="zal.lanterns">Common/Mods and Shit/Lanterns Continued</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods and Shit/Helixien Gas</li>
     <li IfModActiveAll="VanillaExpanded.VFECore,rebuild.cotr.doorsandcorners">Common/Mods and Shit/VE Furniture + Rebuild DAC</li>
@@ -201,8 +201,8 @@
     <li IfModActive="yayoflake.mahjong">Common/Mods and Shit/Mahjong Table</li>
     <li IfModActiveAll="mo.decorationsluxury,dark.signs">Common/Mods and Shit/Banquet Decorations + Signs and Comments</li>
     <li IfModActiveAll="mo.decorationsluxury,Mumei.Signs">Common/Mods and Shit/Banquet Decorations + Signs and Comments</li>
-    <li IfModActive="scpchemfuel.appliances">Common/Mods and Shit/Appliances Expanded</li>
-    <li IfModActiveAll="scpchemfuel.appliances,Ludeon.RimWorld.Ideology">Common/Mods and Shit/Appliances Expanded + Ideology</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances">Common/Mods and Shit/Appliances Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="Ludeon.RimWorld.Ideology">Common/Mods and Shit/Appliances Expanded + Ideology</li>
     <li IfModActive="zal.lanterns">Common/Mods and Shit/Lanterns Continued</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods and Shit/Helixien Gas</li>
     <li IfModActiveAll="VanillaExpanded.VFECore,rebuild.cotr.doorsandcorners">Common/Mods and Shit/VE Furniture + Rebuild DAC</li>
