@@ -8239,7 +8239,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8249,7 +8248,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8263,7 +8261,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8273,7 +8270,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8287,7 +8283,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8297,7 +8292,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8311,7 +8305,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8321,7 +8314,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8797,7 +8789,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8807,7 +8798,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8821,7 +8811,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8831,7 +8820,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8845,7 +8833,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8855,7 +8842,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>
@@ -8869,7 +8855,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </match>
@@ -8879,7 +8864,6 @@
         <value>
           <researchPrerequisites Inherit="False">
             <li>Ferny_Column</li>
-            <li>Stonecutting</li>
           </researchPrerequisites>
         </value>
       </nomatch>

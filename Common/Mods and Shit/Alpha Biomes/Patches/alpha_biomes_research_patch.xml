@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="AB_ExoticWall" or defName="AB_ExoticDoor" or defName="AB_ExoticColumn"]/researchPrerequisites</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="AB_ExoticWall" or defName="AB_ExoticDoor" or defName="AB_ExoticColumn"]</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Ferny_Column</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>/Defs/TerrainDef[defName="AB_AlienWoodFloors_MushroomStalks" or defName="AB_AlienWoodFloors_RedWood" or defName="AB_AlienWoodFloors_CrystalWood"]/researchPrerequisites</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="AB_AlienWoodFloors_MushroomStalks" or defName="AB_AlienWoodFloors_RedWood" or defName="AB_AlienWoodFloors_CrystalWood"]</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Ferny_Column</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>/Defs/TerrainDef[defName="AB_TileRoseQuartz" or defName="AB_TileMudstone" or defName="AB_TileCragstone" or defName="AB_TileObsidian" or defName="AB_FlagstoneRoseQuartz" or defName="AB_FlagstoneMudstone" or defName="AB_FlagstoneCragstone" or defName="AB_FlagstoneObsidian"]/researchPrerequisites</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="AB_TileRoseQuartz" or defName="AB_TileMudstone" or defName="AB_TileCragstone" or defName="AB_TileObsidian" or defName="AB_FlagstoneRoseQuartz" or defName="AB_FlagstoneMudstone" or defName="AB_FlagstoneCragstone" or defName="AB_FlagstoneObsidian"]</xpath>
+    <value>
+      <researchPrerequisites Inherit="False">
+        <li>Ferny_Column</li>
+        <li>Stonecutting</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+</Patch>
