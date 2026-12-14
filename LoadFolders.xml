@@ -78,6 +78,7 @@
     <li IfModActiveAll="oracle.miscellania,Ludeon.RimWorld.Royalty">Common/Mods and Shit/Oracle Miscellania + Royalty</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule">Common/Mods and Shit/VFE Settlers</li>
+    <li IfModActive="VanillaExpanded.VFEMedical">Common/Mods and Shit/VFE Medical</li>
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods and Shit/VFE Spacer</li>
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaquestsexpanded.ancients">Common/Mods and Shit/VQE Ancients</li>
@@ -199,6 +200,7 @@
     <li IfModActiveAll="oracle.miscellania,Ludeon.RimWorld.Royalty">Common/Mods and Shit/Oracle Miscellania + Royalty</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule">Common/Mods and Shit/VFE Settlers</li>
+    <li IfModActive="VanillaExpanded.VFEMedical">Common/Mods and Shit/VFE Medical</li>
     <li IfModActive="VanillaExpanded.VFESpacer">Common/Mods and Shit/VFE Spacer</li>
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaquestsexpanded.ancients">Common/Mods and Shit/VQE Ancients</li>
