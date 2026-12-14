@@ -70,6 +70,7 @@
     <li IfModActiveAll="VanillaExpanded.VGeneticsE,VanillaExpanded.VFEArt">Common/Mods and Shit/VE Genetics + VFE Art</li>
     <li IfModActive="Neronix17.Outland.MoreFloors">Common/Mods and Shit/Outland More Floors</li>
     <li IfModActive="ks.flooringfloors">Common/Mods and Shit/Flooring Floors</li>
+    <li IfModActive="morton.StylesFrigid">Common/Mods and Shit/Morton Styles Frigid</li>
     <li IfModActive="vanillaexpanded.vfearchitect">Common/Mods and Shit/VFE Architect</li>
     <li IfModActive="Harkon.VEAddOn.VanillaExpandedExtraEmbrasures">Common/Mods and Shit/Extra Embrasures</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods and Shit/VFE Art</li>
@@ -190,6 +191,7 @@
     <li IfModActiveAll="VanillaExpanded.VGeneticsE,VanillaExpanded.VFEArt">Common/Mods and Shit/VE Genetics + VFE Art</li>
     <li IfModActive="Neronix17.Outland.MoreFloors">Common/Mods and Shit/Outland More Floors</li>
     <li IfModActive="ks.flooringfloors">Common/Mods and Shit/Flooring Floors</li>
+    <li IfModActive="morton.StylesFrigid">Common/Mods and Shit/Morton Styles Frigid</li>
     <li IfModActive="vanillaexpanded.vfearchitect">Common/Mods and Shit/VFE Architect</li>
     <li IfModActive="Harkon.VEAddOn.VanillaExpandedExtraEmbrasures">Common/Mods and Shit/Extra Embrasures</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods and Shit/VFE Art</li>
