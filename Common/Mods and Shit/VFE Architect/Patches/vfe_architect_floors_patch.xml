@@ -705,6 +705,7 @@
       <success>Always</success>
       <xpath>/Defs/TerrainDef[defName="VFEArch_PlayerPackedDirt"]/researchPrerequisites</xpath>
     </li>
+
     <!-- Other mods' cobblestones and parquets inherit these bases. -->
     <li Class="PatchOperationConditional">
       <xpath>/Defs/TerrainDef[@Name="CobblestoneBase"]/researchPrerequisites</xpath>
@@ -729,6 +730,7 @@
         </value>
       </nomatch>
     </li>
+
     <li Class="PatchOperationConditional">
       <xpath>/Defs/TerrainDef[@Name="VFEArch_WoodenParquetBase"]/researchPrerequisites</xpath>
       <match Class="PatchOperationReplace">

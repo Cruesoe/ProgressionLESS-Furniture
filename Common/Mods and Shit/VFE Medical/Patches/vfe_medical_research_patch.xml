@@ -5,7 +5,6 @@
     <xpath>/Defs/ThingDef[defName="Bed_OperatingTable"]/researchPrerequisites</xpath>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <success>Always</success>
     <xpath>/Defs/ThingDef[defName="Bed_OperatingTable"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
