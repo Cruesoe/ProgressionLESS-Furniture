@@ -20,7 +20,7 @@
   <!-- Runs after every other folder's door patches -->
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
-    <xpath>/Defs/ThingDef[defName="Door" or defName="OrnateDoor" or defName="MDV_DoorCurtain" or defName="MDV_SmallOrnateDoor" or defName="MDV_LouverDoor" or defName="DankPyon_RusticDoor" or defName="RB_DoubleDoor" or defName="RB_LargeOrnateDoor" or defName="VFEArch_SingleDoor" or defName="VFEArch_SingleDoor_Flipped" or defName="DoorSaloon"]/researchPrerequisites</xpath>
+    <xpath>/Defs/ThingDef[defName="Door" or defName="OrnateDoor" or defName="AnimalFlap" or defName="MDV_DoorCurtain" or defName="MDV_SmallOrnateDoor" or defName="MDV_LouverDoor" or defName="DankPyon_RusticDoor" or defName="RB_DoubleDoor" or defName="RB_LargeOrnateDoor" or defName="VFEArch_SingleDoor" or defName="VFEArch_SingleDoor_Flipped" or defName="DoorSaloon"]/researchPrerequisites</xpath>
     <value>
       <li>VFET_Agriculture</li>
     </value>

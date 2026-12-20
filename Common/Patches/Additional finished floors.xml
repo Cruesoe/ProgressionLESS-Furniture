@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (@ParentName="MorbidStoneTile" or @ParentName="TotemicStoneTile" or @ParentName="AM_OcularStone" or @ParentName="AM_KemeticTileStoneBase" or @ParentName="AM_KemeticFineStoneTiles" or @ParentName="VME_CorporateFineStoneTiles" or @ParentName="ASP_Stone_Astronomy_Tile")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (@ParentName="MorbidStoneTile" or @ParentName="TotemicStoneTile" or @ParentName="AM_OcularStone" or @ParentName="AM_KemeticTileStoneBase" or @ParentName="AM_KemeticFineStoneTiles" or @ParentName="VME_CorporateFineStoneTiles" or @ParentName="ASP_Stone_Astronomy_Tile")]</xpath>
+      <value><researchPrerequisites><li>Ferny_Column</li></researchPrerequisites></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (@ParentName="FineTileStoneBase" and (starts-with(defName,"FineTile") or starts-with(defName,"AB_Finestone") or defName="AM_FinestonePristineLimestone"))]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (@ParentName="FineTileStoneBase" and (starts-with(defName,"FineTile") or starts-with(defName,"AB_Finestone") or defName="AM_FinestonePristineLimestone"))]</xpath>
+      <value><researchPrerequisites><li>Ferny_Column</li></researchPrerequisites></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="TileVacstone" or defName="AB_TileRoseQuartz" or defName="AB_TileMudstone" or defName="AB_TileCragstone" or defName="AB_TileObsidian" or defName="AM_TilePristineLimestone" or defName="VFEC_TileConcrete")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="TileVacstone" or defName="AB_TileRoseQuartz" or defName="AB_TileMudstone" or defName="AB_TileCragstone" or defName="AB_TileObsidian" or defName="AM_TilePristineLimestone" or defName="VFEC_TileConcrete")]</xpath>
+      <value><researchPrerequisites><li>Ferny_Column</li></researchPrerequisites></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="FlagstoneVacstone" or defName="AB_FlagstoneRoseQuartz" or defName="AB_FlagstoneMudstone" or defName="AB_FlagstoneCragstone" or defName="AB_FlagstoneObsidian" or defName="AM_FlagstonePristineLimestone" or defName="VFEC_FlagstoneConcrete" or defName="JfF_FlagstoneJade")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="FlagstoneVacstone" or defName="AB_FlagstoneRoseQuartz" or defName="AB_FlagstoneMudstone" or defName="AB_FlagstoneCragstone" or defName="AB_FlagstoneObsidian" or defName="AM_FlagstonePristineLimestone" or defName="VFEC_FlagstoneConcrete" or defName="JfF_FlagstoneJade")]</xpath>
+      <value><researchPrerequisites><li>Ferny_Column</li></researchPrerequisites></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="RB_FinePlankWood" or defName="RB_WoodPlankFloor_Transhumanist" or defName="Tile_Transhumanist" or defName="Plates_Spikecore" or defName="AM_Tile_Scavenger" or defName="AM_Tile_Scavenger_Clean")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (defName="RB_FinePlankWood" or defName="RB_WoodPlankFloor_Transhumanist" or defName="Tile_Transhumanist" or defName="Plates_Spikecore" or defName="AM_Tile_Scavenger" or defName="AM_Tile_Scavenger_Clean")]</xpath>
+      <value><researchPrerequisites><li>Ferny_Column</li></researchPrerequisites></value>
+    </match>
+  </Operation>
+</Patch>

@@ -41,7 +41,8 @@ namespace ProgressionLESSFurniture
 
             foreach (TerrainDef terrain in DefDatabase<TerrainDef>.AllDefsListForReading)
             {
-                if (!terrain.IsFloor || terrain.researchPrerequisites == null || !terrain.researchPrerequisites.Contains(oldDef))
+                // Justice For Flagstone tags its jade flagstone FineFloor rather than Floor
+                if (!(terrain.IsFloor || terrain.defName == "JfF_FlagstoneJade") || terrain.researchPrerequisites == null || !terrain.researchPrerequisites.Contains(oldDef))
                 {
                     continue;
                 }
