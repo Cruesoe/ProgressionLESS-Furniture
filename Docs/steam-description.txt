@@ -17,7 +17,7 @@ Progression: Furniture adds up to [b]110 research projects[/b] depending on your
 [*][b]Industrial:[/b] Comfort furniture, Gaming tables, Chemfuel lights, Sports, Alarm clocks, Electric lights, Display light, Electronics, Advanced electronics.
 [*][b]Spacer:[/b] Spacer doors and frames.
 [/list]
-Carpentry covers walls, doors, floors, bridges and decks, and Basic furniture covers tables, chairs, bedrolls, simple beds and animal beds, including Vanilla Furniture Expanded's simple beds. A few items return to the vanilla or mod research they came from, such as dressers and clocks to Complex furniture, and spacer furniture to Vanilla Furniture Expanded's Spacer research.
+Carpentry covers walls, doors, floors, bridges, decks, fences, pens, egg boxes and animal flaps, and Basic furniture covers tables, chairs, bedrolls, simple beds and animal beds, including Vanilla Furniture Expanded's simple beds. A few items return to the vanilla or mod research they came from, such as dressers and clocks to Complex furniture, and spacer furniture to Vanilla Furniture Expanded's Spacer research.
 
 Stone and metal floors still need Stonecutting or Smithing, and Smithing and Brewing need Basic furniture. Everything else stays in the same era and at the same stage within it, and still needs the other research it did before.
 

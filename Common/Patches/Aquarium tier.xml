@@ -4,7 +4,9 @@
     <xpath>Defs/ResearchProjectDef[defName="Aqua_FishTank" and prerequisites/li="ComplexFurniture"]/techLevel[text()="Neolithic"]</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/ResearchProjectDef[defName="Aqua_FishTank" and prerequisites/li="ComplexFurniture"]/techLevel[text()="Neolithic"]</xpath>
-      <value><techLevel>Medieval</techLevel></value>
+      <value>
+        <techLevel>Medieval</techLevel>
+      </value>
     </match>
   </Operation>
 </Patch>
