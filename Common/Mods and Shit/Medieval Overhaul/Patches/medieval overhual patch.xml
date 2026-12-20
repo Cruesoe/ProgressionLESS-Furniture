@@ -936,6 +936,12 @@
           <success>Always</success>
           <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="MF_BasicFurniture"]</xpath>
           </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/AlphaPrefabs.PrefabDef/researchPrerequisites/li[.="MF_BasicFurniture"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/AlphaPrefabs.PrefabDef/researchPrerequisites/li[.="MF_BasicFurniture"]</xpath>
+          </match>
+        </li>
         </operations>
       </match>
     </Operation>

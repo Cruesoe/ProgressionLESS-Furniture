@@ -605,4 +605,28 @@
   </value>
 </Operation>
 
+<Operation Class="PatchOperationRemove">
+  <success>Always</success>
+  <xpath>/Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="PenMarker" or defName="WallPenMarker" or defName="EggBox" or defName="AnimalFlap"]/researchPrerequisites</xpath>
+</Operation>
+
+<Operation Class="PatchOperationAdd">
+  <xpath>/Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="PenMarker" or defName="WallPenMarker" or defName="EggBox"]</xpath>
+  <value>
+    <researchPrerequisites Inherit="False">
+      <li>Ferny_Column</li>
+      <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+    </researchPrerequisites>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAdd">
+  <xpath>/Defs/ThingDef[defName="AnimalFlap"]</xpath>
+  <value>
+    <researchPrerequisites Inherit="False">
+      <li>Ferny_Column</li>
+    </researchPrerequisites>
+  </value>
+</Operation>
+
 </Patch>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/TerrainDef[defName="TW_Industrialism_FactoryFloor"]/researchPrerequisites/li[text()="Machining"]</xpath>
+    <value>
+      <li>Smithing</li>
+    </value>
+  </Operation>
+</Patch>

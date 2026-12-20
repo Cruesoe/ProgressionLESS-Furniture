@@ -121,6 +121,8 @@
     <li IfModActiveAll="scurvyez.stevesdoors,ponpeco.PFSF">Common/Mods and Shit/Steve's Doors + Ponpeco Sci-Fi</li>
     <li IfModActiveAll="rebuild.cotr.doorsandcorners,ponpeco.PFSF">Common/Mods and Shit/Rebuild DAC + Ponpeco Sci-Fi</li>
     <li IfModActive="ferny.CaptureExpansion">Common/Mods and Shit/Capture Expansion</li>
+    <li IfModActive="neceros.animalmedicalbed">Common/Mods and Shit/Animal Medical Bed</li>
+    <li IfModActive="TW.IS.IndustrialismStyle">Common/Mods and Shit/Industrialism Style</li>
     </v1.6>
   <v1.7>
     <!-- Listed first so its patches run after every other folder's door patches -->
@@ -243,5 +245,8 @@
     <li IfModActiveAll="scurvyez.stevesdoors,ponpeco.PFSF">Common/Mods and Shit/Steve's Doors + Ponpeco Sci-Fi</li>
     <li IfModActiveAll="rebuild.cotr.doorsandcorners,ponpeco.PFSF">Common/Mods and Shit/Rebuild DAC + Ponpeco Sci-Fi</li>
     <li IfModActive="ferny.CaptureExpansion">Common/Mods and Shit/Capture Expansion</li>
+    <li IfModActive="neceros.animalmedicalbed">Common/Mods and Shit/Animal Medical Bed</li>
+    <li IfModActive="TW.IS.IndustrialismStyle">Common/Mods and Shit/Industrialism Style</li>
+    <li IfModActiveAll="kylemhb.leanto,oskarpotocki.vfe.tribals">Common/Mods and Shit/Lean-To + VFE Tribals</li>
     </v1.7>
   </loadFolders>

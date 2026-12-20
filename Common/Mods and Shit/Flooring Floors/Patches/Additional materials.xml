@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only material variants added by the Alpha Biomes, Medieval Overhaul and Odyssey patches. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (starts-with(defName,"KS_WoodABMush") or starts-with(defName,"KS_WoodABRed") or starts-with(defName,"KS_WoodABCrystal") or starts-with(defName,"KS_WoodMODark") or starts-with(defName,"KS_WoodMOBone"))]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (starts-with(defName,"KS_WoodABMush") or starts-with(defName,"KS_WoodABRed") or starts-with(defName,"KS_WoodABCrystal") or starts-with(defName,"KS_WoodMODark") or starts-with(defName,"KS_WoodMOBone"))]</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Ferny_Column</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (starts-with(@ParentName,"ksStone") and starts-with(defName,"KS_") and (substring(defName,string-length(defName)-11)="ABRoseQuartz" or substring(defName,string-length(defName)-9)="ABMudstone" or substring(defName,string-length(defName)-10)="ABCragstone" or substring(defName,string-length(defName)-7)="Obsidian" or substring(defName,string-length(defName)-3)="Clay" or substring(defName,string-length(defName)-7)="Vacstone"))]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and (starts-with(@ParentName,"ksStone") and starts-with(defName,"KS_") and (substring(defName,string-length(defName)-11)="ABRoseQuartz" or substring(defName,string-length(defName)-9)="ABMudstone" or substring(defName,string-length(defName)-10)="ABCragstone" or substring(defName,string-length(defName)-7)="Obsidian" or substring(defName,string-length(defName)-3)="Clay" or substring(defName,string-length(defName)-7)="Vacstone"))]</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Ferny_Column</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and ((@ParentName="ksMetalIndIronBase" or @ParentName="ksMetalSpacerIronBase") and starts-with(defName,"KS_Metal"))]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[defName and not(researchPrerequisites) and ((@ParentName="ksMetalIndIronBase" or @ParentName="ksMetalSpacerIronBase") and starts-with(defName,"KS_Metal"))]</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Ferny_Column</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+  </Operation>
+</Patch>
