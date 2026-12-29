@@ -18,7 +18,7 @@
   <ResearchProjectDef MayRequireAnyOf="Ludeon.RimWorld.Royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule">
     <defName>Ferny_Brazier</defName>
     <label>Braziers and lamps</label>
-    <description>Build braziers and chemlamps to light your colony without electricity.</description>
+    <description>Build braziers to light your colony without electricity. Chemlamps also need Biofuel refining.</description>
     <baseCost>300</baseCost>
     <techLevel>Medieval</techLevel>
     <researchViewX>2.00</researchViewX>
