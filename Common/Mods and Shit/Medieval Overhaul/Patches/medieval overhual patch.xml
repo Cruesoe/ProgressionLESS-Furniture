@@ -11,6 +11,7 @@
           <prerequisites>
             <li>DankPyon_TextileSpinning</li>
             <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+            <li MayRequire="oskarpotocki.vfe.tribals">Ferny_Column</li>
             <li>Ferny_WindowWall</li>
           </prerequisites>
         </value>
@@ -21,6 +22,7 @@
           <prerequisites>
             <li>DankPyon_TextileSpinning</li>
             <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+            <li MayRequire="oskarpotocki.vfe.tribals">Ferny_Column</li>
             <li>Ferny_WindowWall</li>
           </prerequisites>
         </value>
